@@ -1,0 +1,7 @@
+live profit 3419891 largest order 10.0
+22 Dec from $1M 0.001 3.58e+07
+22 Dec from $1M 0.005 6.21e+10
+22 Dec from $1M 0.01 1.33e+13
+18 to 23 Dec from $1.055M, cap 50 2.175e+07 | without the limits per stock and in total 2.314e+07
+18 to 23 Dec from $1.055M, cap 100 3.919e+07 | without the limits per stock and in total 4.221e+07
+18 to 23 Dec from $1.055M, cap 1521 4.242e+08 | without the limits per stock and in total 4.828e+08

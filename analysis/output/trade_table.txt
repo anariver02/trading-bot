@@ -1,0 +1,49 @@
+17
+   open at the end AAPL -15
+   open at the end AMZN -1
+   open at the end EEM 97.0
+   open at the end GLD 4
+   open at the end HYG 130.0
+   open at the end IWM -39.0
+   open at the end JPM -14
+   open at the end NVDA -17.0
+   open at the end SPY -6
+   open at the end TLT 120.0
+   open at the end USO 21
+   open at the end XLE -38
+   open at the end XLF 59.0
+S2             trades   380 | wins 80.3% | avg win       165 | avg loss       -48 | worst     -1026 | best      1035 | total       46649
+18
+S2             trades   700 | wins 77.1% | avg win       206 | avg loss       -70 | worst      -760 | best      1379 | total      100119
+   legs {2: 66} unsold 0
+S3             trades    66 | wins 98.5% | avg win      5270 | avg loss     -3169 | worst     -3169 | best     36192 | total      339368
+S4             trades    49 | wins 89.8% | avg win      4078 | avg loss       -62 | worst      -104 | best     15439 | total      179136
+   unsold 0
+21
+S2             trades   760 | wins 69.5% | avg win       172 | avg loss      -139 | worst     -1337 | best      1349 | total       58735
+   legs {2: 87, 1: 1} unsold 1
+S3             trades    88 | wins 96.6% | avg win      9677 | avg loss    -13516 | worst    -20577 | best     49320 | total      781961
+S4             trades   112 | wins 92.9% | avg win      8025 | avg loss      -127 | worst      -197 | best     39246 | total      833601
+   unsold 0
+22
+S2             trades   780 | wins 71.3% | avg win       165 | avg loss      -111 | worst     -1079 | best      1972 | total       66857
+   legs {2: 80} unsold 0
+S3             trades    80 | wins 100.0% | avg win     14677 | avg loss       nan | worst       363 | best     50186 | total     1174198
+S4             trades    86 | wins 97.7% | avg win      7988 | avg loss      -226 | worst      -274 | best     38639 | total      670531
+   unsold 0
+23
+   open at the end AAPL 32.0
+   open at the end MSFT -2.0
+   open at the end QQQ 15.0
+   open at the end TLT -96.0
+S2             trades   698 | wins 68.2% | avg win       204 | avg loss       -83 | worst     -1210 | best      1530 | total       78760
+   legs {2: 105, 1: 2} unsold 2
+S3             trades   107 | wins 98.1% | avg win     18719 | avg loss     -7448 | worst     -8802 | best    123767 | total     1950581
+S4             trades   102 | wins 100.0% | avg win     17024 | avg loss       nan | worst       195 | best    120309 | total     1736410
+   unsold 1
+S4 big bets    trades     4 | wins 25.0% | avg win    133208 | avg loss    -22168 | worst    -43602 | best    133208 | total       66703
+ALL
+S2             trades  3318 | wins 72.5% | avg win       184 | avg loss       -99 | worst     -1337 | best      1972 | total      351120
+S3             trades   341 | wins 98.2% | avg win     12850 | avg loss     -9769 | worst    -20577 | best    123767 | total     4246108
+S4             trades   349 | wins 95.7% | avg win     10244 | avg loss      -118 | worst      -274 | best    120309 | total     3419678
+S4b            trades     4 | wins 25.0% | avg win    133208 | avg loss    -22168 | worst    -43602 | best    133208 | total       66703

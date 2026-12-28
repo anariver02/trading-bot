@@ -1,0 +1,2 @@
+avg mean pnl -2295 median largest dip -13904 5% worst pnl -23555
+home mean pnl -1083 median largest dip -15480 5% worst pnl -25098

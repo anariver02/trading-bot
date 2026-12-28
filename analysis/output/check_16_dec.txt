@@ -1,0 +1,25 @@
+HOME LEVELS from 15 Dec
+      where jumps landed  median of the day
+AAPL               269.5              266.5
+MSFT               514.2              506.6
+NVDA               201.8              201.7
+SPY                679.3              683.6
+
+HOME = where jumps landed (journal)
+  jumps 10, towards home 10, within 2% 10
+  Dickey-Fuller beta -0.06, t -5.0, critical value -1.97, p 0.0002 | within 4% of home 64%, random walk 19%
+  S4 on minute medians +$129.7k (56 of 57 won) | on the last quote of each minute +$108.1k (50 of 51 won)
+
+HOME = median of the day
+  jumps 9, towards home 9, within 2% 8
+  Dickey-Fuller beta -0.06, t -5.2, critical value -1.97, p 0.0002 | within 4% of home 66%, random walk 19%
+  S4 on minute medians +$129.7k (52 of 53 won) | on the last quote of each minute +$107.4k (50 of 51 won)
+
+S3 at 2x, checked once a minute ('+$109.4k', {'SPY': 57.2, 'AAPL': 11.0, 'MSFT': 32.5, 'NVDA': 8.7}) | at every quote ('+$114.8k', {'SPY': 61.7, 'AAPL': 12.9, 'MSFT': 33.9, 'NVDA': 6.2})
+S3 at 1.5x and 3x ('+$106.7k', {'SPY': 53.3, 'AAPL': 13.2, 'MSFT': 30.9, 'NVDA': 9.3}) ('+$94.0k', {'SPY': 54.0, 'AAPL': 8.7, 'MSFT': 27.3, 'NVDA': 4.0})
+S2 profit and largest dip (24938, -7821)
+S1 before and after costs, by fill: {'3min': (-6, -894), 'next': (-859, -1747), 'own': (13173, 12285)}
+Slower rule, home = 10-minute medians (journal) 436 | positive 32 of 33
+Slower rule, home = raw quotes 506 | positive 33 of 33
+Longest gap of the two-minute detector, log moves (journal, as in the bot) 116 min
+Longest gap of the two-minute detector, percentage moves 63 min

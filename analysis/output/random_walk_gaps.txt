@@ -1,0 +1,5 @@
+2026-12-17 one-minute steps 431, steps across a gap left out 6 | beta -0.078, t -8.1, 5% critical value -1.9, p=0.0001
+2026-12-18 one-minute steps 390, steps across a gap left out 11 | beta -0.052, t -6.2, 5% critical value -1.8, p=0.0001
+2026-12-21 one-minute steps 470, steps across a gap left out 3 | beta -0.043, t -6.4, 5% critical value -1.8, p=0.0001
+2026-12-22 one-minute steps 477, steps across a gap left out 0 | beta -0.049, t -6.7, 5% critical value -1.8, p=0.0001
+2026-12-23 one-minute steps 373, steps across a gap left out 48 | beta -0.052, t -5.9, 5% critical value -1.8, p=0.0001

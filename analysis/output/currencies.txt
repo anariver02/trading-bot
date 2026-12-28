@@ -1,0 +1,13 @@
+S1 as built, after costs [-2126, -2222, -1778, -3057, -2417, -1343] | before costs [269, 130, 26, -688, -140, 532]
+S1 hours with a loss 44 of 47
+S1 on one-minute medians, windows 10 30 [-2648, -2750, -2582, -3186, -2588, -3005]
+S1 on one-minute medians, windows 30 30 [-2623, -2710, -3380, -3184, -3210, -2934]
+S1 on one-minute medians, windows 60 60 [-2315, -2282, -2952, -3575, -2958, -2610]
+S1 on one-minute medians, windows 120 120 [-1759, -779, -2180, -2996, -2364, -2249]
+trend, variants with a positive total 0 of 24
+home levels for 23 Dec [  1.153    1.313  154.0185]
+home rule [2113, 1358, 877, 945, 1577] by pair [[375, 719, 1019], [576, 288, 495], [252, 324, 301], [149, 386, 410], [442, 286, 850]]
+  single next quote [1934, 1156, 156, 1747, 2748] | one more minute [2012, 1070, 915, 1219, 1831] | double costs [1793, 1098, 697, 765, 1277]
+  home 30 bp too high [1451, -34, -720, 263, -175] | too low [2589, 1647, 2161, 1397, 1774]
+  variants positive on every day 33 of 33
+  simulated days without a home: share that earned as much 0.0

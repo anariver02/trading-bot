@@ -1,0 +1,21 @@
+rf 0 8 mean 36.8% sd 40.1% ann 14.6 95% CI 0.9-27.5 log-ret ann 15.1
+rf 0 5 mean 58.8% sd 34.4% ann 27.1 95% CI 3.8-49.5 log-ret ann 29.5
+rf 0.00015873015873015873 8 mean 36.8% sd 40.1% ann 14.6 95% CI 0.9-27.5 log-ret ann 15.1
+rf 0.00015873015873015873 5 mean 58.8% sd 34.4% ann 27.1 95% CI 3.8-49.4 log-ret ann 29.5
+minute pooled daily-scale 4.254530785038742 annual 67.53858241488548 [37, 79, 69, 94, 61]
+2026-12-17 n 158 35 median landing vs prior home: typical |diff| 0.33%, max 1.01% (GOOGL) med |before| 10.9% med |after| 0.69% 4: {'AAPL': 270.8, 'MSFT': 516.5, 'NVDA': 203.0, 'SPY': 679.0} closer 97%
+   episodes 20 toward 19 binom p 0.0000
+2026-12-18 n 82 19 median landing vs prior home: typical |diff| 0.18%, max 2.28% (NVDA) med |before| 11.6% med |after| 0.53% 4: {'AAPL': 269.0, 'MSFT': 516.0, 'NVDA': 206.3, 'SPY': 679.5} closer 98%
+   episodes 14 toward 12 binom p 0.0065
+2026-12-21 n 80 14 median landing vs prior home: typical |diff| 0.22%, max 2.02% (NVDA) med |before| 10.5% med |after| 0.47% 4: {'AAPL': 268.6, 'MSFT': 515.4, 'NVDA': 206.3, 'SPY': 670.6} closer 100%
+   episodes 10 toward 10 binom p 0.0010
+2026-12-22 n 71 12 median landing vs prior home: typical |diff| 0.23%, max 3.81% (TSLA) med |before| 10.6% med |after| 0.56% 4: {'AAPL': 269.3, 'MSFT': 515.6, 'NVDA': 201.1, 'SPY': 680.8} closer 96%
+   episodes 10 toward 9 binom p 0.0107
+2026-12-23 n 95 20 median landing vs prior home: typical |diff| 0.23%, max 1.53% (AMZN) med |before| 10.7% med |after| 0.50% 4: {'AAPL': 270.2, 'MSFT': 515.8, 'NVDA': 201.6, 'SPY': 674.7} closer 95%
+   episodes 14 toward 11 binom p 0.0287
+2026-12-15 jumps 21 starting >4% away 21
+2026-12-17 jumps 40 starting >4% away 35
+2026-12-18 jumps 19 starting >4% away 19
+2026-12-21 jumps 14 starting >4% away 14
+2026-12-22 jumps 13 starting >4% away 12
+2026-12-23 jumps 22 starting >4% away 20

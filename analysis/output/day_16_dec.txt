@@ -1,0 +1,2 @@
+jumps 10 towards home 10 within 2% 10
+4 option stocks 2026-12-16 minutes 202 | beta -0.058, DF t -5.0, 5% critical value -2.0, p=0.0000 | within 4% of home 64%, simulated median 19% | without moves above 5%: beta 0.006 (t 0.6)

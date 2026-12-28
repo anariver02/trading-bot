@@ -1,0 +1,29 @@
+noise: 1.4826*MAD pooled per day % {'15': 0.92, '17': 1.05, '18': 0.97, '21': 0.98, '22': 0.81, '23': 1.16}
+  th      group  jumps  pct_home  resets  caught1m  caught2m  maxgap1  maxgap2
+0.10        all     59        83     206        22        29      356      278
+0.03        all    648        44     206        76        98       72       32
+0.08        all     85        79     206        30        40      356      164
+0.04        all    315        55     206        63        85       89       66
+0.07        all    102        78     206        35        49      332      164
+0.05        all    182        66     206        51        70      177       89
+0.06        all    129        76     206        43        58      178       90
+0.10  dev 15-21     48        81     152        24        30      147      116
+0.08  dev 15-21     65        75     152        30        38      117      103
+0.07  dev 15-21     78        76     152        36        45      117       78
+0.03  dev 15-21    473        43     152        75        97       72       28
+0.06  dev 15-21     94        73     152        41        57      117       71
+0.05  dev 15-21    129        65     152        49        70       72       71
+0.04  dev 15-21    228        53     152        60        85       72       57
+0.05 test 22,23     53        70      54        56        70      177       89
+0.07 test 22,23     24        88      54        33        57      332      164
+0.04 test 22,23     87        61      54        70        85       89       66
+0.08 test 22,23     20        90      54        30        46      356      164
+0.03 test 22,23    175        47      54        78        98       70       32
+0.10 test 22,23     11        91      54        17        26      356      278
+0.06 test 22,23     35        83      54        46        61      178       90
+2026-12-15 longest gap between returns home, minutes 72.0
+2026-12-17 longest gap between returns home, minutes 38.0
+2026-12-18 longest gap between returns home, minutes 50.0
+2026-12-21 longest gap between returns home, minutes 72.0
+2026-12-22 longest gap between returns home, minutes 76.0
+2026-12-23 longest gap between returns home, minutes 65.0

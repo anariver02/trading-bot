@@ -1,0 +1,2 @@
+S3 at 2x by second of the minute, $k: lowest 88.2 highest 115.1 median 102.35 | last quote of the minute +$109.4k
+S4, one change at a time, $k: {'as described': np.float64(129.7), 'strike 4%': np.float64(106.9), 'strike 6%': np.float64(155.8), 'filled at once': np.float64(127.0), 'filled two quotes later': np.float64(147.8), 'three quotes later': np.float64(151.7), '6.5 days to expiry': np.float64(150.0), '7.9 days': np.float64(119.6)} | lowest 106.9 highest 155.8
